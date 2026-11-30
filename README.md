@@ -1,17 +1,28 @@
-# first_flutter_app
+# Flutter_Lab3 — Знакомство с Flutter
 
-A new Flutter project.
+Учебный кроссплатформенный проект на языке Dart с использованием фреймворка Flutter. В ходе работы изучена структура проекта, базовые виджеты и инструменты отладки в VS Code.
 
-## Getting Started
+## Автор
+* **ФИО:** Саидов Бахмуд Мирзаевич
+* **Группа:** ИСП-243
 
-This project is a starting point for a Flutter application.
+## Стек и версии
+* **Flutter:** 3.x.x (stable)
+* **Dart:** 3.x.x
+* **Платформа:** Web (Google Chrome)
+* **IDE:** VS Code
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот приложения
+![Результат работы](img/step9_Саидов.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Запуск
+1. Клонировать репозиторий: `git clone <URL_вашего_репозитория>`
+2. Перейти в папку проекта: `cd first_flutter_app`
+3. Выполнить `flutter pub get`
+4. Запустить командой `flutter run -d chrome`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Что изучили
+* Создание проекта, проверку окружения (`flutter doctor`) и запуск приложения в браузере Chrome.
+* Структуру проекта Flutter и назначение основных директорий (`lib/`, `pubspec.yaml`, `.gitignore`).
+* Разницу между горячей перезагрузкой (`Hot Reload`) и полным перезапуском (`Hot Restart`).
+* Работу с деревом виджетов (`MaterialApp`, `Scaffold`, `Center`, `Container`, `Text`) и инспектором `Flutter DevTools`.
